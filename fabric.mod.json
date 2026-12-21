@@ -1,0 +1,2 @@
+{"schemaVersion":1,"id":"dimavis","version":"1.0.0","name":"Visuals","environment":"client",
+"entrypoints":{"client":["dimavis.Visuals"]},"depends":{"minecraft":"~26.3","fabric-api":"*"}}
